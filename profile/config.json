@@ -1,0 +1,78 @@
+{
+  "username": "chinnuy93",
+  "name": "CHINNU",
+  "role": "Bug bounty hunter · web & API security",
+  "location": "Remote",
+  "about": [
+    {
+      "message": "Hunting IDOR, SSRF and auth bypass on web and API targets",
+      "date": "today"
+    },
+    {
+      "message": "Building recon tooling for bug bounty workflows",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped js-recon and dep-hunter",
+      "date": "last month"
+    },
+    {
+      "message": "Started security research and bug bounty hunting",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Burp Suite", "icon": "burpsuite" },
+    { "name": "Nmap", "icon": "nmap" },
+    { "name": "ffuf", "icon": "ffuf" },
+    { "name": "Wireshark", "icon": "wireshark" },
+    { "name": "Kali Linux", "icon": "kalilinux" },
+    { "name": "HackerOne", "icon": "hackerone" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "SQLite", "icon": "sqlite" }
+  ],
+  "projects": [
+    {
+      "name": "js-recon",
+      "url": "https://github.com/chinnuy93/js-recon",
+      "description": "Client-side JavaScript recon and beautifier that extracts 40+ bug bounty categories in the browser.",
+      "language": "HTML",
+      "tags": ["recon", "javascript", "bug-bounty"]
+    },
+    {
+      "name": "dep-hunter",
+      "url": "https://github.com/chinnuy93/dep-hunter",
+      "description": "Passive, read-only dependency-confusion discovery for authorized security research.",
+      "language": "Python",
+      "tags": ["supply-chain", "recon", "cli"]
+    },
+    {
+      "name": "sd-ssrf-test",
+      "url": "https://github.com/chinnuy93/sd-ssrf-test",
+      "description": "SSRF test harness repo for validating out-of-band server-side request behaviour.",
+      "language": "YAML",
+      "tags": ["ssrf", "testing", "security"]
+    },
+    {
+      "name": "qrlft",
+      "url": "https://github.com/chinnuy93/qrlft",
+      "description": "Fork of QRL file tools: quantum-resistant file signing, verification and hashing.",
+      "language": "Go",
+      "tags": ["post-quantum", "crypto", "go"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/chinnuy93", "icon": "github" },
+    { "label": "Repositories", "url": "https://github.com/chinnuy93?tab=repositories", "icon": "repo" },
+    { "label": "JS Recon Live", "url": "https://chinnuy93.github.io/js-recon/", "icon": "javascript" },
+    { "label": "dep-hunter", "url": "https://github.com/chinnuy93/dep-hunter", "icon": "python" }
+  ]
+}

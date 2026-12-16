@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="Projects">
+<defs><style><![CDATA[
+@font-face{font-family:'JBMono';src:url(data:font/woff2;base64,d09GMgABAAAAAAWMABAAAAAACsgAAAUxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhwoBmA/U1RBVF4AYhEIColMh2wLJgABNgIkA0gEIAWEPgcgDAcbqAijopTR/ZH9ZQI3B7YOliEUIKio1FHIgCFWqPYSYy2sGt9g4XqG96N623MQQxPGnAX/X2Psz327mEiIZJfQGFIwK4msGkkazX9U2fn8syZZkD+3ROKZjxgT/hhHvN5u4aq4at9WJ1XqjoC8/bYRD3Dnu0C7bEBhd2nYJRJJlNpodZCQmmX/Fq3pbsI7SQFRNUoR6xhzb/9tEYwKC1U+aCmfM/M/fz+fF4UDrhAZzXh03qLu1pSNUQE0sQaJ/lECn39bgX0T22wOmJilps+9EQTiAYDxRMTxJEoMiZNEBGLlG8ZZGrVWUM8DwgAMoxIP96edO1vOglaAymUfh7VIBOyxYQBt593qrAUIMMTYSMrB1gYAxxTbl/7+f4vFm1F9MeC89w6s2A4oVkMkmoF0VaAc9xyJlznA6MGmOUlIpV61HLGQDAiCc/D8Ha9FsA8wUaEO0I8vBucY6Uyv1okSA66PVCwiLa9iX7HFxUKSsorPbyR8/BmCcDVcQQBiAQB4kaKIZiAJQCoAlAOkAbpAA8TvccTFmKpBC5xR9CwgzbX5sSUZS4/PTY0tjM2dTk+tp1q+tcyecwhMTt6t+JpIGQRuG1ozWC/rD9AR8oyIsBwrnQf2SaXWoB80RCld2ve6sSLhT+cY6powqOnIKUEUIRRQLEleKC0UX/0DgMYuwkG4REjC3p/2sJB7WDcLb8oZKBiYTbd8KDlyKOBByiL5pnDL9beGu08UfbM3zOStLRcbYpty3xX+TJ9U5yJnDCktaT9SC3hSRBJSALVebQhVTH75lkYdpbu3xYeP5Yr4LFUp37/PXb4uFNv+kL0RggGp/jmVBjK4uulDl8hNb3CV9JciXAeehny+iCGll2MoER8KpjDXUYqApsIZ311/KGOhTSppdzfn8B28gxOd3TKTktDxZYz0UgduvgBR8BLMB/NRYH3DJ3swb3ihQxTzQta+OfmUtGTjdxjX02XjHpJAkJFKEINGakD2ueWElCYlLw/WsfsKEeDfwZeTt9/tTU1vLHH7d/sP2LeiIPYwyz87umST9vHHgIeHE13TSCdnLGzEWcRx0a8MH1LQB+aR/tUNHzpHbnihI8HlRefRhi8PGUQIwXPw4BAJSQC5gPt5LlealbQlmPbflS24jat8ypJpYP8/AcwLOodgGwHoS4Mcz5noGYYuLdY6omnvBB5AUloogAz0gUF8k20a7EELc5vC6akvVtVkbNEr5Wqv0ccz+FW3sOv/LG/9497ksUeqJmeLUaPUBuxBEFfoNQx13Xz9Or6+a5eSiS8Bc/2FPOvDPqmM3uZDWnq7FVuqlQeHNsK4dYYItrefJMRn7GKBP/kS+We0biIkPCS6PDa2TyM5BObvCdPIqHliwjw6YgLcQg2IlLKCesDA1OokRcCqX8uKrvvbGr7VO/cBcH25ZPL4q/PPQxDmzemeQCQDIPwF4Rsw1P9jE+DYxFOjE4xRtj3OjxtFHlKcDTlVwzbhpv4TAF4RSHWWaOtEhniaYyDONI5yDLDPzztL8u2yTKJTltPgHMurF2VFyKVlRqo1KSKIl9nnXViU9I0U+5KTaQS9cjJYWSplrLSEEIeIhJi4MrWIMlIRKyGrRCcnK2eRWURMRRqryC6iqCTB/dW4NUvWrFo1N42PxYzXG6yWiBpJFLzxqf2AtZScvAOKJcpSRSt7+zjrGy7SQcrrjIpykiJCpuuQirK4nKISmnEJWJ9XIrRsWUyCTa0IWhJq+6jlAOMulxucVWUjXYg1AEneVhhb9nMAAA==) format('woff2');font-weight:400;font-style:normal}@font-face{font-family:'JBMono';src:url(data:font/woff2;base64,d09GMgABAAAAAAVkABAAAAAACpgAAAULAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhwoBmA/U1RBVEwAYhEIColIh1sLJgABNgIkA0gEIAWEJgcgDAcbbQijopTRTZL9xYHd5mNhcJB2ukliSafmMa9UHiTcv2IQjl4xSLkg2XYfD/+sfbvvzayohvjTJsE04dU7lbylQCKbTQmoRfPG2RnKyya7vbtNIaRdhyVSaK0sWeUgfgE+7/Gj//cWMuEAJNEIjwcJTGbR2nbBd94EvHq0SCmmmVLu630oeE1m26Q5WsYlA5U9eD3PH+5nure1WDX4cMajqrJRRB2fWHoFZfrnCyywMz3HW+YGbVQNjDo9Ls8t0AlIpRBCYVW2aBM69PTvRbtJtaD1rXMqwFNCDczwWIbgfLX43DkZBvkA2azMQ1lpIjdoArBL7B8n4DEMJG0C0XDozlUAXDIrU/zffIJz7xDNgi6+L3I5P2DWOiG0Sgwi1GLF+ZPeJIQ/MIhCPcKgLIWQ0QsgkBDNWZGHgPwOEgUGcQUpy7IX0G37uzSbxQiKSsnUMMvJLyzefiX1T2/q1bf6KkA7gFKzFiFqekA/gEXAABAXiI/ojEE2pIQaw4EkBELIciu2amKZduRZFSsa+l7bOGv+mJP6I825vLfoS6Qe0tPGB3M9IWVHUg8LRk5Y+gqLNIaMH9aiHv8SGaqkVTdtF0SXcwZckyVEM3ecII8MllitZSFkIsVoVAGSAcL0uEBGssrjMttL/HbH6+Ya6I5iRmKtTO7KnLYANHCzpcLbklu4CUqdExsvfmRH/hps9ymix04ymn+TFMTUJ7WCjTKSjOqgc9eGzIP1UXwKOGB9y+qj6lv0AjvZ3Fm7orK6aOPEkSopZpUEpr1kj21071iPFUnMk636OUZWEEbxk8Q+4hSOhgUsxzhwI/C/KVwx2wm7M6YcX5wbe17H3XpnP6z4ap+P+TeoCKBTxF5iCkW15F5SC0Qw7aG6bSN7RxJJ4aMn3I2P6FS29650CfoDq3n0iqpkvL7H1NnJ9pT9gMjvJY/hamzf56SB48ok3ED2gd2v3fF2/wX4cv3Qjp/aX0A1ZEKxjHp0OybuqG+uvxgD88iKr7l2fGF2Qm4LGH2sCaekkklSB4Q82k1220Z3jxIJ8dKTDCGN7EExliDe2383xeBYitpNpsHcvfMfOK50xmwnhkUWOdF9O4er7DZeVKpzinXAgqR9DYv68F9d0DMhe8e2BsqHYtOUDpTzhsztJN3AVv1GRJKXDXWbz4/B5lzt9My8R8UgppCcO862XWtBhOH62mo1DdvzTHOzsqDOD7yLOu184YnYiXMbz72MvSwkiZMxIIR9mSSjYdVUNyqdotSshllOAq+yzSuW9a+fKEfgiX5CZsdl/TCNVPBoISpzqdu2SBV98HhbG298FlMA4RYkx625uVvLKTJy2To06ztKPDhYJ14WHgjZKC/f21219qz843GLj/D60eXJi7968PvPSt1OY/FZaJYg+OIseWiGuFm0DEiQ7U8dgylM4xQggxqYN9I5WGAMhDALpb8J4JVAvyNa3dB8xOUKiQ4bClG2ofKhZoRJLxipVcUoNOxklJbZGE3G0fRmi5oFgk7DjGatKkaPTu1/o17ZOCgixC5sWpJdkI+TFsPHwytpBiNpVJydT1jCvIiwCLFREUEuGoy4BJ+IsEY4CRwG0zQ3SnxjM3Tj+8wY1Xegkna/feOYiKhl8afkG+HQ2NtI1QOmhwt6ZeIy78dw6npHpPK8V0QcpO/Y0psUbVX2kpLy8M3+XIqDhFNEiPSAaaVPjPNxBeLVhQNC4Z1wV3IP) format('woff2');font-weight:700;font-style:normal}
+
+text{font-family:'JBMono',monospace}
+.pop{animation:pop 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.nameIn{animation:nameIn 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.streakIn{animation:streakIn 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.flip{animation:flip 12s linear infinite both;transform-box:view-box}
+.drop{animation:drop 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.rise{animation:rise 12s linear infinite both}
+.fillIn{animation:fillIn 12s linear infinite both}
+.fade{animation:fade 12s linear infinite both}
+.draw{animation:draw 12s linear infinite both}
+.sweep{animation:sweep 12s linear infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(0)}2.4%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(0)}100%{opacity:0;transform:scale(0)}}
+@keyframes nameIn{0%{opacity:0;transform:scale(.15)}1.6%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.15)}100%{opacity:0;transform:scale(.15)}}
+@keyframes streakIn{0%{opacity:0;transform:scale(.2)}1.2%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}2.2%{opacity:1;transform:scaleX(1)}84%{opacity:1;transform:scaleX(1)}90%{opacity:0;transform:scaleX(0)}100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-42px) scale(.92)}2.6%{opacity:1;transform:translateY(0) scale(1)}84%{opacity:1;transform:translateY(0) scale(1)}90%{opacity:0;transform:translateY(-18px) scale(.96)}100%{opacity:0;transform:translateY(-18px) scale(.96)}}
+@keyframes rise{0%{opacity:0;transform:translateY(10px)}2.4%{opacity:1;transform:translateY(0)}84%{opacity:1;transform:translateY(0)}90%{opacity:0;transform:translateY(10px)}100%{opacity:0;transform:translateY(10px)}}
+@keyframes fillIn{0%{opacity:0}2%{opacity:1}84%{opacity:1}90%{opacity:0}100%{opacity:0}}
+@keyframes fade{0%{opacity:0}2%{opacity:1}84%{opacity:1}90%{opacity:0}100%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:1}14%{stroke-dashoffset:0}84%{stroke-dashoffset:0}90%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes sweep{0%,16%{transform:translateX(0);opacity:0}17%{opacity:.8}27%{transform:translateX(900px);opacity:0}100%{transform:translateX(900px);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+ .pop,.nameIn,.streakIn,.flip,.drop,.rise,.fillIn,.fade,.draw{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+ .sweep{animation:none!important;display:none!important}
+}
+
+]]></style></defs>
+<rect x="1" y="1" width="1278" height="118" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="pop" style="animation-delay:0.05s"><rect x="48" y="48" width="14" height="14" rx="4" fill="#FF5A5E"/></g>
+<g class="rise" style="animation-delay:0.12s">
+<text x="78" y="74" font-size="34" font-weight="700" fill="#FBF3EC">projects</text>
+<text x="1232" y="72" font-size="15" font-weight="400" fill="#A98F8B" text-anchor="end">selected open source work</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="84" viewBox="0 0 300 84" role="img" aria-label="Repositories link">
+<defs><style><![CDATA[
+@font-face{font-family:'JBMono';src:url(data:font/woff2;base64,d09GMgABAAAAAAS0ABAAAAAACQgAAARaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AVBEICoYQhRsLGgABNgIkAzAEIAWEPgcgDAcbXQfIPgXYxsj064u6XWVEFzVOJEyIg+PDPczOTN3HFW7vLwr+/1vL7vtV3WemqmcCxG5kSCcO0EXmxJgeF0AdY3GXhUKwpNaRmyv/3n0fciDfRlIllaCa0kUjVnGdSZnJ5ZxZVdTOjy2Da9WAIFT6AhIQa23fvLT3alHxJu6VyFwpEJpWEjn8QeTtfPSlKaUxCMls9t6mSClN1f4HgH3dJoXW+XpI0Fpc5qRQt+WlZqeJy3FtfOx8TeC2cTQ3frrGBirxxWtR0QYuoDSMKALNAewG3dZLIZABAOOII4mUFAQiEHQzoEaTydmAeUAtDCAQVESSwOHCZUVbKySBFueTLMD7W0o7TNPlTVUzYCAK4iFACpekjIjjo1uRaRJYIFsQy/5ibWtFCGQoMgRl5dIAEM+Z58X+xqP8vEizH6j3/xFY2Z5APyaRAgPN6GAY7eWkvo0C2HusaKbEyCgVFkcsUg8AAg5YxOsC7A+w9BRtQ/oHlOjdwFr50QyLENmE+7wVhGDxQkkBwHnPLCIxQFGz00sAMgDtgBL4DXXT+uaGgDFpY1+UkfmIUrEz8BrLmrJqRi7gJ/H4vIdXW9vmFWZpLh5fVR1l7wZ3HyhV70fGJZOfMGL16Y0VUZ86MpRyii6oZJGGqryBI/f4XqKoXeR6widWq1VSMJl35JoIOU4NoBGxqA9lpuheM+Y3Jl2ZMR6vsN4+3kVhMesaiKslS0ZVeW4dVvB0oXTkckFRkShEc43sB0eR6sgdN3nd/DLu+vqVRCQmN6B8eUEd8/P9hw66SmxwSFRM4DBTGdz18S2NWFyslJT7YMJVQipy/YQHRIf5/v6vnOjHdIdIOyQx4WEYg0YmrM+f+7y/yVpiUpE7XgDORookTSRNVIJzWClNwbQQRDJLHEtIcCQlIh8Gt9+nnT2ZIiIzPjqrsrlsJ6JSlO4VGJWVEK5QUH0fXf/0osgiIYiDAjAmfHH+LwQo5zcoDaQguTA5r7a5xKpQi+HRwUEkhpRCKhW4Yi1OWi9GV2e/YFub7xJieiF1OjaxJL3UPq0sYbNw+7+yzwdp8DAh5hfS5+KTy3MrgU+lJsVErWVera1fvax8YyF0cYXy28DGaMq0sso0GTNAKsMAqVjSlzYDWIes4bj6OQLW9pWfPu0ycegfHHO/AF/3YcTx7+JnYVnyY68gZQCEd2qyVYAe5/tIMNxZdMtVhNzZHSB3PeBv6gO+EwGZSwquSYc6zTEQHeEoXgQe8z/GSbcXnCl7gXNmzeK8abW4RKdkbGqSNY0g09rihzCrrgwRXrkeHlgBDB+mCc+HTvg5IQSG80wRHpnjQzC5FoAJVGUiGJ/uw3FEOFwCuQu8uduDvHh1NxZ4FoXSDsMVIpFsPHl5qvYJixXAEnO26C3w5mmDFtk5CKljydPSOYCK+HWdhnweDjiNtI5Dgh4rlT3iwUMdAaN9XzVVx96tPkGv9e1ai+gM4WpHWgCJvA81Hz8FAA==) format('woff2');font-weight:400;font-style:normal}@font-face{font-family:'JBMono';src:url(data:font/woff2;base64,d09GMgABAAAAAAScABAAAAAACNwAAARDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAVBEICoYQhQ0LGgABNgIkAzAEIAWEJgcgDAcbJQdRVFFayX4kZG7XaIaz2w65KbOVFaFQPBD8Hw//v9+3fc59/42JpFmTDLOEJ6poJPRphAQliKaER7zR7Oftsvdnwz8xFgw8EXYDakKzPLILUR7Lq68K8V+3/XdsZ3wYctYUYRMmgTd+7/8/3Gu3tgU4HyaecTQn9rgxtwWU+LQxac6/7GsYdbKP/2wb4nYv2hgl8FAC7YBUhCI01EKzViHQapwBdOxEcDTIqeD/E0Cg1RYx4mY+c2ZUlYAS4uL5ICb8tRRjDIs797OKQA5hQQWg+ZpaCqGo8mq+0SAPWjxwtp8c19iUJ0haFIJh5pkB4LHzqvqfdU3yhGU2DT367sjFfMQ0aSE0S/QjMI94cD2vCuHmllGEuoR+UoqQ0Q0QSIg635BXQf4CiYJ+DAGW5xDQTl80jz+Plq9MVQJ8ZqmK13JmOQuZzYxQ4BCw3ZVBOxgGOvCLWF3r+1NmSilYTZTk+OGuVfJ6GKsp6ShpmasrkNLk4M0NtF37J+BETDDIwSvUfolxxsDtLULtd3dXTlCAtosx7EifvL5Oiv9q4BwgjkQkAyNFggSgqg1gjx28QqEILTxGmgRS2H4ldbrjgVskwjGQBCCSFE89PtMQdFlG5PwbMugTav9oH7tUo3ux64zBC2+xGfEa2t5QMQokY8WBW8TAiCwJ0BMTbSQJhQMfUfun9Dc+QNv74Me/AQWUS7rY37/4dsx2qIWVwB4roN7Y2r2lCsBM3jeXckz3GvByTM+lfH1yFp+ZFSVwbnAwcS1sVPRtiFb3NnJKtrdvdtL8gSC44rNkt9z4+UEFmMr55tgBneI+sWP6gH39aIvh1U+gTUU2uzX6KNrGuprqs6uB4GePDfkG7/8z3TMqqzx92tMsNcLW0Ts4TvLekNGxkK1pFWc3YBdnZRlvO2AbD6n8mnzjsITyaUIT6OIMYacxlW9lHUDFg5acR4rAzte4Wfcf38ziytiwbUsin6IQFxAYkhtN85OLIxjezbxDDt+0xMhAL8ZXPkMxOTgovCi+APLC4uNCVKbLpxdbFq/Kr1TsbGfKwbSd/5LFeslvX+aWi6RQa+udp2oAzoHcLGrpJQi5Xa0eXYNpyju/5RjlC7x79gVj3Hv//11jTCSVby85EoJ3aJZXb+hLtQGkcLXnVYkhBIMvMbh4DSGQCpL/ZAq8VWj3ULMnalq7FYk2B4qoWvDG5xmFcd9RavYGFdt6UGVROmoY5curzWPzBe0GUa3ZG9SlXetjdsM4r1SxDCUCVMlQJF+WOLR8ufJUCUSrIlYhQ74SlUKUKlHKnFipItli0SpUyj99F5MNCzasWWMamT6VWQxtvotAYi4c5Xb19AslSpWpV6GLh8mGVY2ZondA1yAhDlfhewrQsnCxl+rek6dUBUgrpImrlK0ynVmylCv/9n3VMlnIUqqYJYd6LXW0iDAUwv2n2QAh/EU9dV9Sww==) format('woff2');font-weight:700;font-style:normal}
+
+text{font-family:'JBMono',monospace}
+.pop{animation:pop 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.nameIn{animation:nameIn 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.streakIn{animation:streakIn 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.flip{animation:flip 12s linear infinite both;transform-box:view-box}
+.drop{animation:drop 12s linear infinite both;transform-box:fill-box;transform-origin:center}
+.rise{animation:rise 12s linear infinite both}
+.fillIn{animation:fillIn 12s linear infinite both}
+.fade{animation:fade 12s linear infinite both}
+.draw{animation:draw 12s linear infinite both}
+.sweep{animation:sweep 12s linear infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(0)}2.4%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(0)}100%{opacity:0;transform:scale(0)}}
+@keyframes nameIn{0%{opacity:0;transform:scale(.15)}1.6%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.15)}100%{opacity:0;transform:scale(.15)}}
+@keyframes streakIn{0%{opacity:0;transform:scale(.2)}1.2%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}2.2%{opacity:1;transform:scaleX(1)}84%{opacity:1;transform:scaleX(1)}90%{opacity:0;transform:scaleX(0)}100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-42px) scale(.92)}2.6%{opacity:1;transform:translateY(0) scale(1)}84%{opacity:1;transform:translateY(0) scale(1)}90%{opacity:0;transform:translateY(-18px) scale(.96)}100%{opacity:0;transform:translateY(-18px) scale(.96)}}
+@keyframes rise{0%{opacity:0;transform:translateY(10px)}2.4%{opacity:1;transform:translateY(0)}84%{opacity:1;transform:translateY(0)}90%{opacity:0;transform:translateY(10px)}100%{opacity:0;transform:translateY(10px)}}
+@keyframes fillIn{0%{opacity:0}2%{opacity:1}84%{opacity:1}90%{opacity:0}100%{opacity:0}}
+@keyframes fade{0%{opacity:0}2%{opacity:1}84%{opacity:1}90%{opacity:0}100%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:1}14%{stroke-dashoffset:0}84%{stroke-dashoffset:0}90%{stroke-dashoffset:1}100%{stroke-dashoffset:1}}
+@keyframes sweep{0%,16%{transform:translateX(0);opacity:0}17%{opacity:.8}27%{transform:translateX(900px);opacity:0}100%{transform:translateX(900px);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+ .pop,.nameIn,.streakIn,.flip,.drop,.rise,.fillIn,.fade,.draw{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+ .sweep{animation:none!important;display:none!important}
+}
+
+]]></style></defs>
+<rect x="1" y="1" width="298" height="82" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="rise" style="animation-delay:0.05s">
+<svg x="75.4" y="30" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><path d="M9 9v11"/></svg>
+<text x="109.4" y="49" font-size="16" font-weight="700" fill="#FBF3EC">Repositories</text>
+</g>
+</svg>
