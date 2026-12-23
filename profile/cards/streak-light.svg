@@ -410,6 +410,7 @@ text{font-family:'JBMono',monospace}
 <rect x="932" y="112" width="14" height="14" rx="3.5" fill="#F1E2DD" class="pop" style="animation-delay:0.624s"/>
 <rect x="932" y="129" width="14" height="14" rx="3.5" fill="#F1E2DD" class="pop" style="animation-delay:0.628s"/>
 <rect x="932" y="146" width="14" height="14" rx="3.5" fill="#F1E2DD" class="pop" style="animation-delay:0.632s"/>
+<rect x="932" y="163" width="14" height="14" rx="3.5" fill="#F1E2DD" class="pop" style="animation-delay:0.636s"/>
 <rect x="218" y="146" width="14" height="14" rx="3.5" fill="#E1141A" class="streakIn" style="animation-delay:0.900s"/>
 <text x="48" y="266" font-size="12" font-weight="400" fill="#7A5E5A">Less</text>
 <rect x="86" y="252" width="13" height="13" rx="3" fill="#F1E2DD"/>
