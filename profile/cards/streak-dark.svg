@@ -31,18 +31,18 @@ text{font-family:'JBMono',monospace}
 ]]></style></defs>
 <rect x="1" y="1" width="1278" height="418" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
 <rect x="48" y="45" width="10" height="10" rx="2" fill="#FF5A5E"/><text x="66" y="56" font-size="14" font-weight="700" fill="#A98F8B" letter-spacing="2">CONTRIBUTIONS</text>
-<text x="65" y="102" font-size="11" fill="#A98F8B">Jan</text>
-<text x="150" y="102" font-size="11" fill="#A98F8B">Feb</text>
-<text x="218" y="102" font-size="11" fill="#A98F8B">Mar</text>
-<text x="286" y="102" font-size="11" fill="#A98F8B">Apr</text>
-<text x="354" y="102" font-size="11" fill="#A98F8B">May</text>
-<text x="439" y="102" font-size="11" fill="#A98F8B">Jun</text>
-<text x="507" y="102" font-size="11" fill="#A98F8B">Jul</text>
-<text x="575" y="102" font-size="11" fill="#A98F8B">Aug</text>
-<text x="660" y="102" font-size="11" fill="#A98F8B">Sep</text>
-<text x="728" y="102" font-size="11" fill="#A98F8B">Oct</text>
-<text x="813" y="102" font-size="11" fill="#A98F8B">Nov</text>
-<text x="881" y="102" font-size="11" fill="#A98F8B">Dec</text>
+<text x="48" y="102" font-size="11" fill="#A98F8B">Jan</text>
+<text x="133" y="102" font-size="11" fill="#A98F8B">Feb</text>
+<text x="201" y="102" font-size="11" fill="#A98F8B">Mar</text>
+<text x="269" y="102" font-size="11" fill="#A98F8B">Apr</text>
+<text x="337" y="102" font-size="11" fill="#A98F8B">May</text>
+<text x="422" y="102" font-size="11" fill="#A98F8B">Jun</text>
+<text x="490" y="102" font-size="11" fill="#A98F8B">Jul</text>
+<text x="558" y="102" font-size="11" fill="#A98F8B">Aug</text>
+<text x="643" y="102" font-size="11" fill="#A98F8B">Sep</text>
+<text x="711" y="102" font-size="11" fill="#A98F8B">Oct</text>
+<text x="796" y="102" font-size="11" fill="#A98F8B">Nov</text>
+<text x="864" y="102" font-size="11" fill="#A98F8B">Dec</text>
 <rect x="48" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.000s"/>
 <rect x="48" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.004s"/>
 <rect x="48" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.008s"/>
@@ -108,14 +108,14 @@ text{font-family:'JBMono',monospace}
 <rect x="184" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.120s"/>
 <rect x="201" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.108s"/>
 <rect x="201" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.112s"/>
-<rect x="201" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.116s"/>
+<rect x="201" y="146" width="14" height="14" rx="3.5" fill="#9A1218" class="pop" style="animation-delay:0.116s"/>
 <rect x="201" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.120s"/>
 <rect x="201" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.124s"/>
 <rect x="201" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.128s"/>
 <rect x="201" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.132s"/>
 <rect x="218" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.120s"/>
 <rect x="218" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.124s"/>
-<rect x="218" y="146" width="14" height="14" rx="3.5" fill="#9A1218" class="pop" style="animation-delay:0.128s"/>
+<rect x="218" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.128s"/>
 <rect x="218" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.132s"/>
 <rect x="218" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.136s"/>
 <rect x="218" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.140s"/>
@@ -256,17 +256,17 @@ text{font-family:'JBMono',monospace}
 <rect x="558" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.360s"/>
 <rect x="558" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.364s"/>
 <rect x="558" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.368s"/>
-<rect x="558" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.372s"/>
+<rect x="558" y="163" width="14" height="14" rx="3.5" fill="#FF5A5E" class="pop" style="animation-delay:0.372s"/>
 <rect x="558" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.376s"/>
 <rect x="558" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.380s"/>
-<rect x="558" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.384s"/>
+<rect x="558" y="214" width="14" height="14" rx="3.5" fill="#E1141A" class="pop" style="animation-delay:0.384s"/>
 <rect x="575" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.372s"/>
 <rect x="575" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.376s"/>
 <rect x="575" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.380s"/>
-<rect x="575" y="163" width="14" height="14" rx="3.5" fill="#FF5A5E" class="pop" style="animation-delay:0.384s"/>
+<rect x="575" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.384s"/>
 <rect x="575" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.388s"/>
 <rect x="575" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.392s"/>
-<rect x="575" y="214" width="14" height="14" rx="3.5" fill="#E1141A" class="pop" style="animation-delay:0.396s"/>
+<rect x="575" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.396s"/>
 <rect x="592" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.384s"/>
 <rect x="592" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.388s"/>
 <rect x="592" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.392s"/>
@@ -364,14 +364,14 @@ text{font-family:'JBMono',monospace}
 <rect x="813" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.552s"/>
 <rect x="813" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.556s"/>
 <rect x="813" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.560s"/>
-<rect x="813" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.564s"/>
+<rect x="813" y="214" width="14" height="14" rx="3.5" fill="#FF5A5E" class="pop" style="animation-delay:0.564s"/>
 <rect x="830" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.552s"/>
 <rect x="830" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.556s"/>
 <rect x="830" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.560s"/>
 <rect x="830" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.564s"/>
 <rect x="830" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.568s"/>
 <rect x="830" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.572s"/>
-<rect x="830" y="214" width="14" height="14" rx="3.5" fill="#FF5A5E" class="pop" style="animation-delay:0.576s"/>
+<rect x="830" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.576s"/>
 <rect x="847" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.564s"/>
 <rect x="847" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.568s"/>
 <rect x="847" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.572s"/>
@@ -396,25 +396,19 @@ text{font-family:'JBMono',monospace}
 <rect x="898" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.600s"/>
 <rect x="898" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.604s"/>
 <rect x="898" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.608s"/>
-<rect x="898" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.612s"/>
+<rect x="898" y="163" width="14" height="14" rx="3.5" fill="#9A1218" class="pop" style="animation-delay:0.612s"/>
 <rect x="898" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.616s"/>
 <rect x="898" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.620s"/>
 <rect x="898" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.624s"/>
 <rect x="915" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.612s"/>
 <rect x="915" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.616s"/>
 <rect x="915" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.620s"/>
-<rect x="915" y="163" width="14" height="14" rx="3.5" fill="#9A1218" class="pop" style="animation-delay:0.624s"/>
+<rect x="915" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.624s"/>
 <rect x="915" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.628s"/>
 <rect x="915" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.632s"/>
 <rect x="915" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.636s"/>
 <rect x="932" y="112" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.624s"/>
-<rect x="932" y="129" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.628s"/>
-<rect x="932" y="146" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.632s"/>
-<rect x="932" y="163" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.636s"/>
-<rect x="932" y="180" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.640s"/>
-<rect x="932" y="197" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.644s"/>
-<rect x="932" y="214" width="14" height="14" rx="3.5" fill="#24100F" class="pop" style="animation-delay:0.648s"/>
-<rect x="218" y="146" width="14" height="14" rx="3.5" fill="#FF5A5E" class="streakIn" style="animation-delay:0.900s"/>
+<rect x="201" y="146" width="14" height="14" rx="3.5" fill="#FF5A5E" class="streakIn" style="animation-delay:0.900s"/>
 <text x="48" y="266" font-size="12" font-weight="400" fill="#A98F8B">Less</text>
 <rect x="86" y="252" width="13" height="13" rx="3" fill="#24100F"/>
 <rect x="103" y="252" width="13" height="13" rx="3" fill="#5A0D12"/>
